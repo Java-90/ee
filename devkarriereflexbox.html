@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0px;
+      }
+      .containerA {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+      }
+
+      .containerB {
+        width: 20%;
+        height: 100vh;
+        display: flex;
+
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        background-color: rgb(20, 20, 81);
+      }
+
+      .containerC {
+        width: 80%;
+        height: 100vh;
+        display: flex;
+
+        flex-direction: column;
+      }
+
+      .containerDC {
+        width: 100%;
+        height: 10vh;
+        display: flex;
+
+        justify-content: space-between;
+        padding-left: 20px;
+      }
+
+      .containerEC {
+        width: 100%;
+        height: 60%;
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+        padding-left: 20px;
+      }
+
+      .containerFC {
+        width: 100%;
+        height: 30%;
+        display: flex;
+
+        padding-left: 20px;
+        justify-content: space-between;
+        padding-top: 20px;
+        padding-bottom: 0px;
+      }
+
+      .Bb {
+        background-color: rgb(205, 53, 53);
+        width: 100%;
+        height: 10vh;
+        justify-content: center;
+        color: white;
+        align-items: center;
+        display: flex;
+        font-size: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+      }
+
+      .bbb {
+        background-color: rgb(16, 78, 139);
+        height: 5vh;
+        width: 100%;
+
+        color: white;
+        align-items: center;
+        display: flex;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+      }
+
+      .bb {
+        background-color: rgb(16, 78, 139);
+        height: 5vh;
+        width: 85%;
+        padding-left: 145px;
+
+        border-radius: 10px;
+
+        color: white;
+        align-items: center;
+        display: flex;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        padding-left: 20px;
+      }
+
+      .bb:hover {
+        background-color: rgb(99, 31, 99);
+      }
+
+      .inbbb {
+        height: 50vh;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+      }
+
+      .dc {
+        flex-basis: 80px;
+        height: 100%;
+        background-color: rgb(16, 78, 139);
+        color: white;
+        align-items: center;
+        display: flex;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        justify-content: center;
+      }
+
+      .pc {
+        background-color: rgb(205, 92, 92);
+        flex-basis: 80px;
+        height: 100%;
+        color: white;
+        align-items: center;
+        display: flex;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        justify-content: center;
+      }
+
+      .tc {
+        flex-basis: 175px;
+      }
+
+      .ec {
+        flex-basis: 100%;
+        height: 95%;
+        background-color: rgb(20, 20, 81);
+        color: white;
+
+        display: flex;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        padding: 15px;
+      }
+
+      .fc1 {
+        background-color: rgb(89, 29, 146);
+        color: white;
+        padding: 15px;
+        display: flex;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        margin-right: 5px;
+      }
+
+      .fc2 {
+        background-color: rgb(16, 78, 139);
+        color: white;
+        padding: 15px;
+        display: flex;
+        font-size: 15px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        margin-left: 5px;
+      }
+
+      .s {
+        flex-basis: 48%;
+        height: 85%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="containerA">
+      <div class="containerB">
+        <div class="Bb">Dashboard</div>
+        <div class="bb">Übersicht</div>
+        <div class="bb">Statisiken</div>
+        <div class="bb">Berichte</div>
+        <div class="bb">Einstellungen</div>
+        <div class="bb">Benutzer</div>
+        <div class="bb">Hilfe</div>
+        <div class="inbbb">
+          <div class="bbb">Übersicht</div>
+        </div>
+      </div>
+      <!--gehört nur in A-->
+
+      <div class="containerC">
+        <!--gehört nur in A-->
+
+        <div class="containerDC">
+          <div class="dc">Suche</div>
+          <div class="dc tc">Benachichtungen</div>
+          <div class="pc">Profil</div>
+        </div>
+        <!--gehört  in C-->
+
+        <div class="containerEC">
+          <div class="ec">Hauptinhalt</div>
+        </div>
+        <!--gehört  in C-->
+
+        <div class="containerFC">
+          <div class="fc1 s">Widget1</div>
+          <div class="fc2 s">Widget2</div>
+        </div>
+        <!--gehört  in C-->
+      </div>
+    </div>
+  </body>
+</html>
